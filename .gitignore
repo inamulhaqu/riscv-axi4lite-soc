@@ -1,0 +1,6 @@
+obj_dir/
+*.vcd
+*.fst
+*.log
+runs/
+Echiphub_picorv32_uart_axilite_Soc_Subsystem/
